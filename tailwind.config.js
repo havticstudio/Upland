@@ -8,9 +8,13 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+       red: '#FF6231'
       },
+      fontFamily: {
+        Darker: ["Darker Grotesque", "sans-serif"],
+        Roboto: ["Roboto", "sans-serif"],
+        Codystar: ["Codystar", "sans-serif"],
+      }, 
     },
   },
   plugins: [],
